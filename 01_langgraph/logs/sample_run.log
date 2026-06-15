@@ -1,0 +1,21 @@
+2024-11-15 10:15:32.001 | INFO     | langgraph_basic | User: What is 42 multiplied by 17?
+2024-11-15 10:15:32.002 | INFO     | langgraph_basic | Agent node — step 0
+2024-11-15 10:15:33.450 | INFO     | langgraph_basic | LLM requested tool: calculator_tool
+2024-11-15 10:15:33.451 | INFO     | langgraph_basic | Executing tool: calculator_tool with args: {'expression': '42 * 17'}
+2024-11-15 10:15:33.452 | INFO     | langgraph_basic | Tool result: Result: 714
+2024-11-15 10:15:33.453 | INFO     | langgraph_basic | Agent node — step 1
+2024-11-15 10:15:34.890 | INFO     | langgraph_basic | LLM returned final answer
+2024-11-15 10:15:34.891 | INFO     | langgraph_basic | Final answer: 42 multiplied by 17 equals 714.
+2024-11-15 10:15:34.892 | INFO     | langgraph_router | Classifying input: Unauthorized access detected on production se...
+2024-11-15 10:15:34.893 | INFO     | langgraph_router | Classification: security / critical
+2024-11-15 10:15:34.894 | WARNING  | langgraph_router | SECURITY incident detected!
+2024-11-15 10:15:34.895 | INFO     | langgraph_router | Route taken: security → Ticket TKT-A1B2C3D4 created
+2024-11-15 10:15:35.100 | INFO     | langgraph_router | Classifying input: Database server is down...
+2024-11-15 10:15:35.101 | INFO     | langgraph_router | Classification: infrastructure / critical
+2024-11-15 10:15:35.102 | INFO     | langgraph_router | Route taken: infrastructure → Ticket TKT-E5F6G7H8 created
+2024-11-15 10:15:35.200 | INFO     | langgraph_research | Gathering policy info for: refund policy
+2024-11-15 10:15:35.201 | INFO     | langgraph_research | Analyzing 1 findings
+2024-11-15 10:15:35.202 | INFO     | langgraph_research | Generating recommendation
+2024-11-15 10:15:35.300 | INFO     | langgraph_approval | Creating ticket for: Escalate server outage to VP
+2024-11-15 10:15:35.301 | INFO     | langgraph_approval | ⏸ Graph paused — awaiting human approval
+2024-11-15 10:15:36.000 | INFO     | langgraph_approval | APPROVED — sending notification for TKT-I9J0K1L2

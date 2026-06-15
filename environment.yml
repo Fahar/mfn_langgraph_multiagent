@@ -1,0 +1,20 @@
+# ============================================================
+# Conda Environment: agentic_tutorial
+# ============================================================
+# Usage:
+#   conda env create -f environment.yml
+#   conda activate agentic_tutorial
+#
+# For framework-specific dependencies, see each folder's
+# requirements.txt and install separately.
+# ============================================================
+
+name: agentic_tutorial
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - -r requirements.txt

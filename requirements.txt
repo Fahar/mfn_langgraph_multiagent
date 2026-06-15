@@ -1,0 +1,26 @@
+# ============================================================
+# Root requirements — shared dependencies
+# ============================================================
+# These are lightweight, conflict-free packages used across
+# all framework modules. Framework-specific deps are in each
+# folder's own requirements.txt.
+# ============================================================
+
+# Environment & config
+python-dotenv>=1.0.0
+
+# Data validation
+pydantic>=2.0.0
+
+# Testing
+pytest>=8.0.0
+pytest-mock>=3.12.0
+
+# CLI & display
+rich>=13.0.0
+
+# Logging
+loguru>=0.7.0
+
+# OpenAI (base client, used by multiple frameworks)
+openai>=1.30.0

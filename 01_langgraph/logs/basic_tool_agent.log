@@ -1,0 +1,63 @@
+2026-06-14 14:57:53.107 | INFO     | langgraph_basic | User: What is 42 multiplied by 17?
+2026-06-14 15:06:38.882 | INFO     | langgraph_basic | User: What is 42 multiplied by 17?
+2026-06-14 15:06:40.010 | INFO     | langgraph_basic | Agent node — step 0
+2026-06-14 15:08:38.028 | INFO     | langgraph_basic | User: What is 42 multiplied by 17?
+2026-06-14 15:08:39.094 | INFO     | langgraph_basic | Agent node — step 0
+2026-06-14 15:20:22.508 | INFO     | langgraph_basic | User: What is 42 multiplied by 17?
+2026-06-14 15:20:23.623 | INFO     | langgraph_basic | Agent node — step 0
+2026-06-14 15:20:26.207 | INFO     | langgraph_basic | LLM requested tool: calculator_tool
+2026-06-14 15:20:26.209 | INFO     | langgraph_basic | Executing tool: calculator_tool with args: {'expression': '42 * 17'}
+2026-06-14 15:20:26.210 | INFO     | langgraph_basic | Tool result: Result: 714...
+2026-06-14 15:20:26.211 | INFO     | langgraph_basic | Agent node — step 1
+2026-06-14 15:20:27.311 | INFO     | langgraph_basic | LLM returned final answer
+2026-06-14 15:20:27.312 | INFO     | langgraph_basic | Final answer: 42 multiplied by 17 is 714.
+2026-06-14 15:20:27.314 | INFO     | langgraph_basic | User: What is our company's refund policy?
+2026-06-14 15:20:27.319 | INFO     | langgraph_basic | Agent node — step 0
+2026-06-14 15:20:28.371 | INFO     | langgraph_basic | LLM requested tool: search_company_policy
+2026-06-14 15:20:28.373 | INFO     | langgraph_basic | Executing tool: search_company_policy with args: {'query': 'refund policy'}
+2026-06-14 15:20:28.374 | INFO     | langgraph_basic | Tool result: Found 2 relevant section(s):
+
+ACME Corporation — Company Policy Document
+===========================...
+2026-06-14 15:20:28.374 | INFO     | langgraph_basic | Agent node — step 1
+2026-06-14 15:20:30.556 | INFO     | langgraph_basic | LLM returned final answer
+2026-06-14 15:20:30.557 | INFO     | langgraph_basic | Final answer: Our company's refund policy states that:
+
+- All customers are eligible for a full refund within 30 days of purchase.
+- Refunds must be requested through the support portal or by contacting customer support directly.
+- Digital products are refundable only if the customer has not accessed more than 10% of the content.
+- Physical products must be returned in their original packaging.
+- Shipping costs for returns are covered by ACME Corporation only for defective products.
+2026-06-14 15:20:30.561 | INFO     | langgraph_basic | User: Hello, how are you?
+2026-06-14 15:20:30.568 | INFO     | langgraph_basic | Agent node — step 0
+2026-06-14 15:20:32.160 | INFO     | langgraph_basic | LLM returned final answer
+2026-06-14 15:20:32.161 | INFO     | langgraph_basic | Final answer: Hello! I'm just a computer program, so I don't have feelings, but I'm here and ready to help you. How can I assist you today?
+2026-06-14 15:22:39.515 | INFO     | langgraph_basic | User: What is 42 multiplied by 17?
+2026-06-14 15:22:40.588 | INFO     | langgraph_basic | Agent node — step 0
+2026-06-14 15:22:42.471 | INFO     | langgraph_basic | LLM requested tool: calculator_tool
+2026-06-14 15:22:42.472 | INFO     | langgraph_basic | Executing tool: calculator_tool with args: {'expression': '42 * 17'}
+2026-06-14 15:22:42.472 | INFO     | langgraph_basic | Tool result: Result: 714...
+2026-06-14 15:22:42.473 | INFO     | langgraph_basic | Agent node — step 1
+2026-06-14 15:22:43.410 | INFO     | langgraph_basic | LLM returned final answer
+2026-06-14 15:22:43.411 | INFO     | langgraph_basic | Final answer: 42 multiplied by 17 is 714.
+2026-06-14 15:22:43.413 | INFO     | langgraph_basic | User: What is our company's refund policy?
+2026-06-14 15:22:43.419 | INFO     | langgraph_basic | Agent node — step 0
+2026-06-14 15:22:44.496 | INFO     | langgraph_basic | LLM requested tool: search_company_policy
+2026-06-14 15:22:44.497 | INFO     | langgraph_basic | Executing tool: search_company_policy with args: {'query': 'refund policy'}
+2026-06-14 15:22:44.498 | INFO     | langgraph_basic | Tool result: Found 2 relevant section(s):
+
+ACME Corporation — Company Policy Document
+===========================...
+2026-06-14 15:22:44.498 | INFO     | langgraph_basic | Agent node — step 1
+2026-06-14 15:22:46.691 | INFO     | langgraph_basic | LLM returned final answer
+2026-06-14 15:22:46.691 | INFO     | langgraph_basic | Final answer: Our company's refund policy is as follows:
+
+- All customers are eligible for a full refund within 30 days of purchase.
+- Refunds must be requested through the support portal or by contacting customer support directly.
+- Digital products are refundable only if the customer has not accessed more than 10% of the content.
+- Physical products must be returned in original packaging.
+- Shipping costs for returns are covered by ACME Corporation for defective products only.
+2026-06-14 15:22:46.693 | INFO     | langgraph_basic | User: Hello, how are you?
+2026-06-14 15:22:46.700 | INFO     | langgraph_basic | Agent node — step 0
+2026-06-14 15:22:47.918 | INFO     | langgraph_basic | LLM returned final answer
+2026-06-14 15:22:47.919 | INFO     | langgraph_basic | Final answer: Hello! I'm just a computer program, so I don't have feelings, but I'm here and ready to help you with anything you need. How can I assist you today?
